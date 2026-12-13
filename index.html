@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/ads.js"></script>
 <title>BienestarconNay</title>
 <meta name="description" content="Catálogo de productos FuXion en Perú con precios en soles. Arma tu pedido, consúltalo por WhatsApp o compra en la tienda virtual con asesoría de Naysha (BienestarconNay), distribuidora independiente.">
 <!--
@@ -11,8 +12,8 @@
   <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','TU_PIXEL_ID');fbq('track','PageView');</script>
 
   ===== ETIQUETA DE GOOGLE (Google Ads / GA4) =====
-  No se pega aquí: escribe tu ID (AW-123456789) en CONFIG.adsId y las etiquetas de cada conversión
-  (AW-123456789/AbCdEf) en CONFIG.adsConv. La etiqueta solo se carga si el ID es real.
+  No se pega aquí: escribe tu ID (AW-123456789) y las etiquetas de cada conversión
+  (AW-123456789/AbCdEf) en el archivo ads.js. La etiqueta solo se carga si el ID es real.
   Eventos que envía la página si el píxel o gtag existen: view_item_list, add_to_cart, whatsapp_click (Contact), begin_checkout,
   store_click, generate_lead (Lead), registro_socio. Nunca se envía información de salud ni el texto del chat.
 -->
@@ -326,8 +327,8 @@ const CONFIG = {
   store: "https://ifuxion.com/nayshablas/enrollment/products",                              // link de clientes
   join: "https://ifuxion.com/nayshablas/enrollment/enrollmentconfiguration?CustomerTypeID=1", // link de socios
   photo:"img/naysha-cuerpo.webp",                          // URL o data: de tu foto (cuadrada)
-  adsId: "",                          // Google Ads, ej. "AW-123456789"
-  adsConv: {wa: "", store: "", join: ""},  // etiquetas de conversión, ej. "AW-123456789/AbCdEf"
+  adsId: (window.ADS || {}).adsId || "",   // se configura en ads.js
+  adsConv: (window.ADS || {}).adsConv || {},  // se configura en ads.js
   images: {                           // fotos del catálogo FuXion (sin precios), por nombre de producto
     "Rexet": "img/rexet.webp",
     "Liquid Fiber": "img/liquid-fiber.webp",
