@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BienestarconNay para ti</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Catálogo de productos FuXion en Perú con precios en soles. Arma tu pedido, consúltalo por WhatsApp o compra en la tienda virtual con asesoría de Naysha (BienestarconNay), distribuidora independiente.">
+<!--
+  ===== PÍXEL DE META (pegar aquí al publicar en tu dominio) =====
+  Quita los signos de comentario y reemplaza TU_PIXEL_ID.
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','TU_PIXEL_ID');fbq('track','PageView');</script>
+
+  ===== ETIQUETA DE GOOGLE (Google Ads / GA4) =====
+  No se pega aquí: escribe tu ID (AW-123456789) en CONFIG.adsId y las etiquetas de cada conversión
+  (AW-123456789/AbCdEf) en CONFIG.adsConv. La etiqueta solo se carga si el ID es real.
+  Eventos que envía la página si el píxel o gtag existen: view_item_list, add_to_cart, whatsapp_click (Contact), begin_checkout,
+  store_click, generate_lead (Lead), registro_socio. Nunca se envía información de salud ni el texto del chat.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a bright, friendly personal shop in Peru that asks the visitor what they want to improve
+   IDEA a friendly shop counter that starts with a question: what do you want to improve? then the product lines as shelves
+   PICTURE a collage of three real product photos with the advisor badge; below, a shoppable catalogue in soles
+   COLOUR self-care health tones: mint and sky gradients on near-white, fresh green action, clear blue support, each product line its own colour
+   TYPE Sora display + Inter text
+   LAYOUT laptop: title left, picture right, then catalogue grid with order panel; phone: title, picture, actions, sticky order bar */
+:root{color-scheme:light dark;--bg:light-dark(#f7fbf9,#0f1a17);--ink:light-dark(#14322a,#eaf6f1);--mut:light-dark(#4f6a62,#a9c2b9);--em:#1971c2;--emd:#0f3d33;--mango:#ff8a00;--gold:#23893a;--coral:#23893a;--berry:light-dark(#1971c2,#74b6f2);--card:light-dark(#ffffff,#172622);--line:light-dark(#dcebe4,#26403a);--soft:light-dark(#eaf6ef,#1a2c27);--draft:#ffe066}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.2vw,50px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:18px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.topbar{background:#0f3d33;color:#fff;font-size:15px}
+.topbar .wrap{display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px max(5vw,16px)}
+.topbar .tel{color:#fff;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap}
+.topbar .tb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.topbar .tw{background:#25d366;color:#06301a}.topbar .ts{background:#fff;color:#0f3d33}
+.topbar .lbl-s{display:none}
+@media (max-width:560px){.topbar{font-size:14px}.topbar .wrap{gap:8px;padding:6px 10px;flex-wrap:nowrap}.topbar .lbl,.topbar .lbl-l{display:none}.topbar .lbl-s{display:inline}.topbar .tb{padding:6px 12px;min-height:34px}
+nav .wrap>.btn.sm,nav .brand small{display:none}nav .wrap{padding:8px 16px}section[id],header[id]{scroll-margin-top:100px}}
+section[id],header[id]{scroll-margin-top:130px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{font:700 18px Sora,sans-serif;text-decoration:none;margin-right:auto}
+.brand small{display:block;font:500 13px Inter,sans-serif;color:var(--mut)}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--mango);outline-offset:2px}
+.b1{background:var(--coral);color:#fff;box-shadow:0 6px 18px #23893a40}
+.b2{background:transparent;border-color:currentColor;color:inherit}
+.b3{background:var(--em);color:#fff}
+.sm{min-height:44px;padding:8px 16px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:18px;color:var(--mut);margin:18px 0 26px;max-width:34em}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;color:var(--mut);font-size:15px}
+.trust span::before{content:"✓ ";color:var(--em);font-weight:700}
+.pic{position:relative;aspect-ratio:1/0.92;border-radius:28px;overflow:hidden;background:color-mix(in srgb,var(--card) 60%,transparent)}
+.col{position:absolute;inset:0;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:12px 12px 92px}
+.col img{width:100%;height:100%;object-fit:contain;background:#fff;border-radius:18px;padding:10px;min-height:0}
+.col .c1{grid-row:1/3}
+.badge{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:12px;background:var(--bg);color:var(--ink);border-radius:18px;padding:10px 16px 10px 10px;max-width:calc(100% - 32px)}
+.av{width:90px;height:120px;border:3px solid #fff;box-shadow:0 6px 18px rgba(20,50,42,.28);border-radius:16px;flex:none;background:var(--berry);color:#fff;display:grid;place-items:center;font:700 20px Sora,sans-serif;background-size:cover;background-position:center}
+.badge b{display:block}
+.badge span{font-size:14px;color:var(--mut)}
+.warm{background:linear-gradient(120deg,light-dark(#e3f6ea,#12291f) 0%,light-dark(#e6f3fb,#10232f) 60%,light-dark(#fff4e0,#2a2414) 100%)}
+.warm .b2{color:var(--ink)}
+.kick{display:inline-block;background:var(--card);color:var(--berry);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px;border-radius:16px;background:color-mix(in srgb,var(--card) 75%,transparent)}
+.stats div{padding:14px 10px;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:700 24px Sora,sans-serif;color:var(--coral)}
+.stats span{font-size:13px;color:var(--mut)}
+.cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.con{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.con h3{font-size:19px}
+.con q{display:block;font-size:14px;background:var(--soft);border-radius:10px;padding:8px 10px;quotes:none}
+.con q b{display:block}
+.con .acts{margin-top:auto}
+@media(max-width:1000px){.cons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cons{grid-template-columns:minmax(0,1fr)}}
+.goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.goal{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;font:600 16px Inter,sans-serif;color:var(--ink);cursor:pointer;min-height:84px;transition:border-color .2s,transform .2s}
+.goal:hover{border-color:var(--gc);transform:translateY(-3px)}
+.goal i{width:52px;height:52px;border-radius:14px;background:var(--gc);display:grid;place-items:center;font:700 22px Sora,sans-serif;color:#fff;font-style:normal}
+.goal small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.lh{grid-column:1/-1;display:flex;gap:14px;align-items:center;margin-top:18px;padding:14px 18px;border-radius:16px;background:color-mix(in srgb,var(--lc) 13%,var(--card));border-left:6px solid var(--lc)}
+.lh:first-child{margin-top:0}
+.lh h3{font-size:20px}
+.lh p{color:var(--mut);font-size:14px}
+.top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ben{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14px;align-content:start}
+.ben li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:6px}
+.ben li::before{content:"✓";color:var(--gold);font-weight:700}
+.why{font-size:14px;background:var(--soft);border-radius:10px;padding:8px 10px;color:var(--ink)}
+.flag{position:absolute;top:12px;left:12px;background:var(--mango);color:#fff;font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:999px}
+.prod{position:relative}
+.ticker{background:var(--em);color:#fff;font-size:14px;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-flex;gap:40px;padding:12px 0;animation:tick 40s linear infinite}
+.ticker span::before{content:"● ";color:#bfe3ff}
+@keyframes tick{to{transform:translateX(-50%)}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.head p{max-width:36em}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.shop{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:14px}
+.prod{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+.prod:hover{border-color:var(--mango);transform:translateY(-3px)}
+.ph{margin:-2px -4px 4px;border-radius:12px;aspect-ratio:4/3;overflow:hidden;display:grid;place-items:center;background:#fff}
+.ph img{width:100%;height:100%;object-fit:contain;padding:6px;transition:transform .3s}
+.prod:hover .ph img{transform:scale(1.04)}
+.ph.dk{background:#0b0b0b}
+.ph.dk img{object-fit:cover;padding:0}
+.ph svg{width:100%;height:100%;display:block}
+.prod .tag{font-size:13px;font-weight:600;color:var(--berry)}
+.prod p{color:var(--mut);font-size:14px}
+.prod>p:not(.why){flex:1;font-size:13px}
+.prod select{min-height:44px;font-size:15px}
+.price{font:700 22px Sora,sans-serif;white-space:nowrap}
+.stick{height:8px;border-radius:6px}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.empty{color:var(--mut);padding:20px 0}
+.cart{position:sticky;top:84px;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:22px;padding:20px;display:grid;gap:12px}
+.cart ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-height:46vh;overflow:auto}
+.cart li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:15px}
+.cart li small{color:var(--mut);grid-column:1}
+.cart li .amt{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.qty{display:flex;align-items:center;gap:6px;grid-column:1/-1}
+.qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 18px Inter,sans-serif;cursor:pointer}
+.qty .rm{width:auto;border-radius:999px;padding:0 12px;font-size:13px;margin-left:auto}
+.tot{display:flex;justify-content:space-between;font:700 20px Sora,sans-serif}
+.tot span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.small{font-size:13px;color:var(--mut)}
+.bar{display:none}
+.note{font-size:13px;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.step{background:var(--card);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.step svg{width:56px;height:56px}
+.step p{color:var(--mut)}
+.tst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.q{border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px;margin:0}
+.q blockquote{margin:0;font-size:17px}
+.q footer{font-size:14px;color:var(--mut)}
+.biz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}
+.list li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--mango);box-shadow:inset 0 0 0 6px var(--emd)}
+.honest{margin-top:22px;padding:16px 18px;border-radius:16px;background:var(--card);font-size:15px;color:var(--mut)}
+form{background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select{font:16px Inter,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.chk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;font-weight:400;font-size:14px;color:var(--mut)}
+.chk input{min-height:20px;width:20px;height:20px;margin-top:2px}
+.err{color:var(--berry);font-size:14px;min-height:1em}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;padding:12px 0}
+details p{color:var(--mut);padding-bottom:14px;max-width:62em}
+.faq{max-width:860px}
+.cta{text-align:center;display:grid;justify-items:center;gap:18px}
+.cta .acts{justify-content:center}
+.foot{background:var(--emd);color:#cfc8dd;font-size:14px}
+.foot .wrap{display:grid;gap:12px}
+.foot b{color:#fff}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0004}
+.wa svg{width:32px;height:32px}
+.d{display:none}
+body.draft .d{display:inline-block;background:var(--draft);color:#2b2300;font:600 13px Inter,sans-serif;padding:2px 8px;border-radius:6px;margin:4px 0;vertical-align:middle}
+body.draft .drafttop{display:block}
+.drafttop{display:none;background:var(--draft);color:#2b2300;font-size:14px;padding:10px max(5vw,16px);text-align:center}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.float{animation:bob 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}.float{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media(max-width:960px){.shop{grid-template-columns:minmax(0,1fr)}.cart{position:static}.bar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 88px 10px 16px;background:var(--emd);color:#fff}.bar[hidden]{display:none}.bar b{white-space:nowrap}}
+@media(max-width:1000px){.goals,.top{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero,.biz{grid-template-columns:minmax(0,1fr)}.steps,.tst{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:520px){.goals{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stats b{font-size:20px}.hero .acts .btn{flex:1 1 100%}.pic{aspect-ratio:1/1}}
+</style>
+</head>
+<body class="draft">
+<div class="drafttop">Borrador: lo marcado en amarillo falta confirmarlo (foto, testimonios, entregas y pagos). Se oculta con <b>draft:false</b> en la configuración.</div>
+
+<nav><div class="topbar"><div class="wrap"><span><span class="lbl">Pedidos y asesoría: </span><a class="tel" href="tel:+51941393627" data-ev="llamada_top"><span data-k="phone">+51 941 393 627</span></a></span><a class="tb tw" data-wa="Hola Naysha, vi tu página y quiero hacer un pedido" data-ev="whatsapp_top" href="#">WhatsApp</a><a class="tb ts" data-store data-ev="store_top" href="#"><span class="lbl-l">Comprar en mi tienda</span><span class="lbl-s">Mi tienda</span></a></div></div><div class="wrap">
+  <a class="brand" href="#inicio">Bienestar<span style="color:var(--coral)">con</span>Nay<small>Naysha · Distribuidora independiente FuXion · Perú</small></a>
+  <div class="links"><a href="#preocupa">¿Qué te preocupa?</a><a href="#catalogo">Catálogo</a><a href="#comprar">Cómo comprar</a><a href="#negocio">Ser socio</a><a href="#faq">Preguntas</a></div>
+  <a class="btn b3 sm" data-wa="Hola Naysha, quiero asesoría para elegir productos" data-ev="whatsapp_nav" href="#">Escríbeme</a>
+</div></nav>
+
+<header class="band warm" id="inicio"><div class="wrap hero">
+  <div>
+    <span class="kick">Productos FuXion en Perú · Asesoría con Naysha</span>
+    <h1>¿Qué parte de tu día quieres mejorar?</h1>
+    <p class="lead">Más energía por la mañana, una rutina digestiva, mejores batidos para entrenar o un momento para ti. Cuéntame qué buscas y te ayudo a elegir entre las líneas FuXion, con precios en soles y pedido por WhatsApp.</p>
+    <div class="acts">
+      <a class="btn b1" href="#preocupa" data-ev="ver_condiciones">Cuéntame qué te preocupa</a>
+      <a class="btn b2" data-wa="Hola Naysha, quiero consultar por unos productos" data-ev="whatsapp_hero" href="#">Consultar por WhatsApp</a>
+    </div>
+    <div class="stats"><div><b id="nProd">36</b><span>productos</span></div><div><b>8</b><span>líneas FuXion</span></div><div><b>1 a 1</b><span>asesoría por WhatsApp</span></div></div>
+  </div>
+  <div class="pic">
+    <div class="col">
+      <img class="c1" src="img/nutraday.webp" alt="Nutraday">
+      <img class="c2" src="img/beauty-in.webp" alt="Beauty-In">
+      <img class="c3" src="img/biopro-tect.webp" alt="Biopro+ Tect">
+    </div>
+    <div class="badge"><div class="av" id="av">N</div><div><b>Asesoría con <span data-k="name">Naysha</span></b><span><span data-k="city">Perú</span> · WhatsApp <span data-k="phone"></span></span></div></div>
+  </div>
+</div></header>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="band" id="preocupa"><div class="wrap">
+  <div class="head"><h2>¿Qué te preocupa hoy?</h2><p style="color:var(--mut)">Toca tu caso: te muestro qué dice el catálogo FuXion y me escribes para orientarte.</p></div>
+  <div class="cons" id="cons"></div>
+  <p class="honest" style="margin-top:20px">Estos productos son alimentos y complementos nutricionales: no curan ni tratan enfermedades y no reemplazan tu tratamiento. Si tienes colesterol alto, glucosa elevada u otra condición, sigue las indicaciones de tu médico y consúltale antes de tomarlos. Las frases citadas son del catálogo oficial FuXion.</p>
+</div></section>
+
+<section class="band" id="mejorar"><div class="wrap">
+  <div class="head"><h2>¿Qué te gustaría mejorar?</h2><p style="color:var(--mut)">Toca la opción que más se parece a ti y te muestro la línea de productos que va con eso.</p></div>
+  <div class="goals" id="goals"></div>
+  <p class="note" style="color:var(--mut)">¿Tienes una condición de salud o tomas medicamentos? Consulta primero con tu médico; yo te oriento sobre los productos, no doy diagnósticos.</p>
+</div></section>
+
+<section class="band" id="top" style="background:var(--soft)"><div class="wrap">
+  <div class="head"><h2>Para empezar: mis recomendados y por qué</h2><p style="color:var(--mut)">Los productos que suelo recomendar a quien recién empieza.</p></div>
+  <span class="d">Falta: confírmame tus 4 productos más vendidos; estos son una propuesta</span>
+  <div class="top" id="topGrid"></div>
+</div></section>
+
+<section class="band" id="catalogo"><div class="wrap">
+  <div class="head"><h2>Catálogo por líneas, con precios en soles</h2><p style="color:var(--mut)">Elige la presentación y agrégala a tu pedido. Al final me lo envías por WhatsApp y te confirmo disponibilidad y entrega.</p></div>
+  <div class="tools"><label for="qs" style="flex:1 1 260px;max-width:420px">Buscar producto<input id="qs" type="search" placeholder="Ej. Nutraday, proteína, café" autocomplete="off"></label></div>
+  <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+  <div class="shop">
+    <div><div class="prods" id="prods"></div><p class="empty" id="none" hidden>No encontré ese producto. Escríbeme y te ayudo.</p></div>
+    <aside class="cart" id="pedido" aria-label="Tu pedido">
+      <h3 style="font-size:22px">Tu pedido</h3>
+      <ul id="lines"></ul>
+      <p class="small" id="cartEmpty">Aún no agregas productos.</p>
+      <div class="tot"><span>Total productos</span><span id="total">S/ 0.00</span></div>
+      <p class="small">Precio de lista. El costo de entrega depende de tu zona y te lo confirmo antes de pagar.</p>
+      <a class="btn b3" id="sendCart" data-ev="begin_checkout" href="#">Enviar pedido por WhatsApp</a>
+      <a class="btn b2" data-store data-ev="store_cart" href="#">Comprar en la tienda virtual</a>
+    </aside>
+  </div>
+  <p class="note mut">Beneficios tomados del catálogo oficial FuXion. *Junto a una dieta balanceada y ejercicio. Precios de lista de diciembre de 2026; pueden cambiar y se confirman al hacer el pedido. Ingredientes de referencia del catálogo: revisa siempre la etiqueta del producto. Son alimentos y complementos nutricionales, no medicamentos, y no reemplazan una alimentación variada ni la consulta con un profesional de salud.</p>
+  <p class="note" style="color:var(--mut)">Imágenes de producto del catálogo oficial FuXion.</p>
+</div></section>
+
+<div class="bar" id="bar" hidden><span><b id="barN">0 productos</b> · <b id="barT">S/ 0.00</b></span><a class="btn b1 sm" href="#pedido">Ver pedido</a></div>
+
+<section class="band" id="comprar"><div class="wrap">
+  <div class="head"><h2>Dos formas de comprar</h2></div>
+  <div class="steps">
+    <div class="step"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="var(--gold)"/><path d="M17 29l7 7 15-16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Arma tu pedido aquí</h3><p>Agrega productos al pedido y envíamelo por WhatsApp. Te respondo con disponibilidad, costo de entrega y total a pagar.</p></div>
+    <div class="step"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="var(--mango)"/><rect x="16" y="20" width="24" height="20" rx="3" fill="#1d1200"/><path d="M21 20v-3a7 7 0 0 1 14 0v3" stroke="#1d1200" stroke-width="3" fill="none"/></svg><h3>O compra en mi tienda virtual</h3><p>Entra a la tienda virtual oficial con mi enlace, elige tus productos y paga ahí con los medios disponibles.</p></div>
+    <div class="step"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="var(--gold)"/><rect x="12" y="22" width="20" height="14" rx="2" fill="#fff"/><path d="M32 26h6l5 5v5H32z" fill="#fff"/><circle cx="19" cy="38" r="3.5" fill="#fff"/><circle cx="37" cy="38" r="3.5" fill="#fff"/></svg><h3>Recibe y te acompaño</h3><p>Te explico cómo preparar cada producto según su etiqueta y sigo pendiente por WhatsApp.</p></div>
+  </div>
+  <div class="acts" style="margin-top:28px"><a class="btn b1" data-store data-ev="store_steps" href="#">Ir a la tienda virtual</a><a class="btn b2" data-wa="Hola Naysha, quiero que me recomiendes productos" data-ev="whatsapp_steps" href="#">Prefiero que me asesores</a></div>
+  <span class="d">Falta: medios de pago, zonas de entrega y tiempos</span>
+</div></section>
+
+<section class="band" id="testimonios" style="background:var(--card)"><div class="wrap">
+  <div class="head"><h2>Lo que dicen mis clientes</h2><p style="color:var(--mut)">Experiencias personales; cada persona es distinta.</p></div>
+  <div class="tst" id="tst"></div>
+</div></section>
+
+<section class="band" id="negocio"><div class="wrap biz">
+  <div>
+    <h2>¿Quieres ser socio independiente de FuXion?</h2>
+    <p style="color:var(--mut);margin-top:16px">Si te gustan los productos y te interesa recomendarlos, te explico cómo funciona: el registro, las compras que se requieren, cómo se ganan comisiones y cuánto tiempo pide. Decides con toda la información.</p>
+    <ul class="list">
+      <li><span><b>Registro con mi código.</b> Te inscribes en la oficina virtual y te acompaño en el proceso.</span></li>
+      <li><span><b>Capacitación.</b> Formación sobre productos y atención a clientes con mi equipo.</span></li>
+      <li><span><b>Requisitos claros.</b> Hay un kit o compra inicial y volúmenes mínimos para mantenerte activo. Te los muestro antes de decidir.</span></li>
+      <li><span><b>Es un negocio, no un empleo.</b> Requiere tiempo, constancia y ventas reales a clientes.</span></li>
+    </ul>
+    <p class="honest">Los ingresos dependen del trabajo y las ventas de cada persona. No hay ganancias garantizadas y muchas personas ganan poco o nada. Pídeme el plan de compensación oficial y los requisitos vigentes antes de registrarte.</p>
+    <div class="acts" style="margin-top:20px"><a class="btn b1" data-join data-ev="registro_socio" href="#">Registrarme como socio</a></div>
+  </div>
+  <form id="f" novalidate>
+    <h3 style="font-size:24px">Hablemos por WhatsApp</h3>
+    <p style="color:var(--mut);font-size:15px">Déjame tus datos y se abre WhatsApp con tu mensaje listo.</p>
+    <label for="fn">Nombre<input id="fn" name="nombre" autocomplete="name" required></label>
+    <label for="fc">Distrito o ciudad<input id="fc" name="ciudad" autocomplete="address-level2"></label>
+    <label for="fi">Me interesa
+      <select id="fi" name="interes"><option value="comprar">Comprar productos</option><option value="negocio">Ser socio independiente</option><option value="ambos">Las dos cosas</option></select></label>
+    <label class="chk" for="fp"><input type="checkbox" id="fp" required><span>Autorizo el uso de mis datos para que me contacten sobre mi consulta, según la <a href="#privacidad">política de privacidad</a> (Ley 29733 de Protección de Datos Personales).</span></label>
+    <p class="err" id="ferr" role="alert"></p>
+    <a class="btn b3" id="fsend" href="#">Abrir WhatsApp</a>
+  </form>
+</div></section>
+
+<section class="band" id="faq" style="background:var(--card)"><div class="wrap faq">
+  <h2 style="margin-bottom:18px">Preguntas frecuentes</h2>
+  <details><summary>¿Este es el sitio oficial de FuXion?</summary><p>No. Soy distribuidora independiente en Perú. Puedes comprar en la tienda virtual oficial a través de mi enlace o hacerme tu pedido por WhatsApp, y yo te asesoro antes y después.</p></details>
+  <details><summary>¿Cuánto cuesta la entrega y a qué zonas llega?</summary><p>Depende de tu distrito o ciudad. Te confirmo el costo y la fecha antes de que pagues. No cobro nada que no hayamos acordado.</p><span class="d">Falta: zonas de entrega y costos</span></details>
+  <details><summary>¿Cómo pago?</summary><p>En la tienda virtual pagas con los medios que ofrece. Si haces el pedido por WhatsApp, te indico los medios disponibles.</p><span class="d">Falta: medios de pago (Yape, Plin, transferencia, tarjeta)</span></details>
+  <details><summary>¿Cómo sé qué contiene cada producto?</summary><p>Cada ficha resume los ingredientes de referencia del catálogo. Si la necesitas, te envío la foto de la etiqueta vigente con ingredientes, alérgenos y modo de uso.</p></details>
+  <details><summary>¿Los productos reemplazan medicamentos o comidas?</summary><p>No. Son alimentos y complementos nutricionales. Si tienes una condición médica, estás embarazada o en lactancia, o tomas medicamentos, consulta a un profesional de salud antes de usarlos.</p></details>
+  <details><summary>¿Necesito ser socio para comprar?</summary><p>No. Puedes comprar como cliente. Si luego quieres emprender, te explico las opciones.</p></details>
+</div></section>
+
+<section class="band warm"><div class="wrap cta">
+  <h2>¿Armamos tu pedido?</h2>
+  <p style="max-width:34em;color:var(--mut)">Escríbeme y te digo por dónde empezar, qué presentación te conviene y cuánto sale con la entrega.</p>
+  <div class="acts"><a class="btn b1" data-wa="Hola Naysha, vi tu página y quiero información" data-ev="whatsapp_final" href="#">Escribir por WhatsApp</a><a class="btn b2" data-store data-ev="store_final" href="#">Ver la tienda virtual</a></div>
+</div></section>
+
+<footer class="band foot" id="privacidad"><div class="wrap">
+  <p><b>BienestarconNay</b> · <span data-k="name">Naysha</span>, distribuidora independiente de FuXion en <span data-k="city">Perú</span> · WhatsApp <span data-k="phone"></span></p>
+  <p>Este no es el sitio web oficial de FuXion. FuXion y sus productos son marcas de su respectivo titular. Los productos son alimentos y complementos nutricionales; no son medicamentos. Precios de lista en soles, sujetos a cambio y a disponibilidad.</p>
+  <p><b>Privacidad.</b> Los datos que compartes por el formulario o WhatsApp se usan solo para responder tu consulta y gestionar tu pedido. No se venden ni se ceden a terceros. Puedes pedir acceso, corrección o eliminación de tus datos escribiendo al WhatsApp indicado. Esta página puede usar el píxel de Meta y la etiqueta de Google para medir visitas de anuncios, sin enviar información de salud.</p>
+</div></footer>
+
+<a class="wa" data-wa="Hola Naysha, quiero información" data-ev="whatsapp_float" href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+{
+/* ===== CONFIGURACIÓN: edita solo este bloque ===== */
+const CONFIG = {
+  draft: false,                        // false para ocultar las marcas amarillas
+  name: "Naysha",
+  city: "Perú",
+  whatsapp: "51941393627",            // 51 + número, sin espacios ni +
+  store: "https://ifuxion.com/nayshablas/enrollment/products",                              // link de clientes
+  join: "https://ifuxion.com/nayshablas/enrollment/enrollmentconfiguration?CustomerTypeID=1", // link de socios
+  photo:"img/naysha-cuerpo.webp",                          // URL o data: de tu foto (cuadrada)
+  adsId: "",                          // Google Ads, ej. "AW-123456789"
+  adsConv: {wa: "", store: "", join: ""},  // etiquetas de conversión, ej. "AW-123456789/AbCdEf"
+  images: {                           // fotos del catálogo FuXion (sin precios), por nombre de producto
+    "Rexet": "img/rexet.webp",
+    "Liquid Fiber": "img/liquid-fiber.webp",
+    "Flora Liv": "img/flora-liv.webp",
+    "Prunex1": "img/prunex1.webp",
+    "Alpha Balance": "img/alpha-balance.webp",
+    "Berry Balance": "img/berry-balance.webp",
+    "Biopro+ Tect": "img/biopro-tect.webp",
+    "Protein Active": "img/protein-active.webp",
+    "Nutraday": "img/nutraday.webp",
+    "Vita Xtra T+": "img/vita-xtra-t.webp",
+    "Vitaenergía": "img/vitaenergia.webp",
+    "Xpeed": "img/xpeed.webp",
+    "Vera+": "img/vera.webp",
+    "Gano+ T": "img/gano-t.webp",
+    "Gano+ Cappuccino": "img/gano-cappuccino.webp",
+    "Café Ganomax": "img/cafe-ganomax.webp",
+    "Thermo T3": "img/thermo-t3.webp",
+    "NoCarb-T": "img/nocarb-t.webp",
+    "Chocolate Fit": "img/chocolate-fit.webp",
+    "Café & Café Fit": "img/cafe-cafe-fit.webp",
+    "Café & Café Fit Cappuccino": "img/cafe-cafe-fit-cappuccino.webp",
+    "Biopro+ Fit": "img/biopro-fit.webp",
+    "Protein Active Fit": "img/protein-active-fit.webp",
+    "Protein Xoup": "img/protein-xoup.webp",
+    "Probal": "img/probal.webp",
+    "Passion": "img/passion.webp",
+    "Youth Elixir": "img/youth-elixir.webp",
+    "Golden FLX": "img/golden-flx.webp",
+    "Beauty-In": "img/beauty-in.webp",
+    "ON": "img/on.webp",
+    "No Stress": "img/no-stress.webp",
+    "Pre Sport": "img/pre-sport.webp",
+    "Xtra Mile": "img/xtra-mile.webp",
+    "Post Sport": "img/post-sport.webp",
+    "Biopro+ Sport": "img/biopro-sport.webp",
+    "Protein Active Sport": "img/protein-active-sport.webp"
+  },
+  darkImages: ["Xpeed","Pre Sport","Xtra Mile","Post Sport","Biopro+ Sport","Protein Active Sport"],
+  testimonials: [                     // solo testimonios reales y con permiso
+    // {text:"...", who:"Nombre, distrito"}
+  ]
+};
+/* Catálogo Perú: precios de lista en céntimos (fuente: base maestra 05/12/2026, estado A).
+   Para cambiar un precio, edita el número; 12950 = S/ 129.50. Formato: [categoría, nombre, descripción, [[presentación, código, céntimos], ...]] */
+const CATS = [  // líneas del catálogo FuXion (con nombres sin promesas)
+  {id:"limpia", label:"Línea Limpia", d:"Fibras, probióticos y extractos vegetales para tu rutina digestiva.", c:"#5fb33a"},
+  {id:"nutricion", label:"Nutrición y regeneración", d:"Batidos de proteína láctea y vegetal para complementar tu alimentación.", c:"#2f8fe0"},
+  {id:"energia", label:"Energía y revitalización", d:"Bebidas con vitaminas, minerales y extractos para empezar el día.", c:"#ff8a00"},
+  {id:"inmuno", label:"Línea Inmunológica", d:"Aloe vera, ganoderma, tés y cafés para tu rutina diaria.", c:"#0f8f83"},
+  {id:"fit", label:"Línea Fit", d:"Cafés, tés, batidos y sopas para acompañar un plan de alimentación y actividad física.", c:"#06a3c7"},
+  {id:"antiedad", label:"Anti-edad y belleza", d:"Colágeno, especias y extractos de frutas.", c:"#d1166b"},
+  {id:"mental", label:"Vigor mental", d:"Aminoácidos y extractos para tus días de estudio o trabajo.", c:"#7c4ddb"},
+  {id:"sport", label:"Sport Pro Edition", d:"Para antes, durante y después de entrenar.", c:"#26213a"}
+];
+const BEN = {  // beneficios según el texto del catálogo FuXion (sin enfermedades ni promesas de peso)
+  "Rexet": ["Mantener el cuerpo en equilibrio", "Aporta vitaminas del complejo B, C y D"],
+  "Liquid Fiber": ["Mejorar el balance de la flora intestinal", "Promover la salud digestiva"],
+  "Flora Liv": ["Equilibrar la flora intestinal para asimilar mejor los nutrientes", "Mantener activo tu sistema de defensa"],
+  "Prunex1": ["Tener un adecuado tránsito intestinal", "Sentirte más liviano"],
+  "Alpha Balance": ["Tener más energía para tu día", "Mantener tu organismo balanceado"],
+  "Berry Balance": ["Promover el equilibrio de la flora del tracto urinario", "Antioxidantes de berries con vitaminas C y E"],
+  "Biopro+ Tect": ["Mantener saludable tu sistema de defensas", "Elevar el aporte de proteína de tu dieta diaria"],
+  "Protein Active": ["Asimilación óptima de aminoácidos esenciales", "Elevar el aporte de proteína de tu dieta diaria"],
+  "Nutraday": ["Complementar tu nutrición con vitaminas y minerales", "Antioxidantes de frutas para toda la familia"],
+  "Vita Xtra T+": ["Mantenerte alerta y de buen ánimo", "Mejorar tu desempeño diario"],
+  "Vitaenergía": ["Disipar la sensación de fatiga", "Bebida multivitamínica sabor maíz morado"],
+  "Xpeed": ["Energía con maca, guaraná y teína", "Vitamina B5 para tu sistema productor de energía"],
+  "Vera+": ["Mantener activas tus defensas naturales", "Reducir el daño oxidativo"],
+  "Gano+ T": ["Mantener activas tus defensas naturales", "Té sabor naranja con ganoderma"],
+  "Gano+ Cappuccino": ["Apoyar el funcionamiento normal de tus defensas", "Cappuccino con antioxidantes"],
+  "Café Ganomax": ["Mantener tu actividad diaria", "Café gourmet con ganoderma y uña de gato"],
+  "Thermo T3": ["Aumentar tu resistencia antes de hacer ejercicio", "Mezcla de tres tés con limón"],
+  "NoCarb-T": ["Controlar los carbohidratos de tu dieta*", "Fibras solubles, cromo y té verde"],
+  "Chocolate Fit": ["Incrementar la sensación de satisfacción", "Bebida 100% vegetal de cacao amazónico"],
+  "Café & Café Fit": ["Reducir la sensación de cansancio", "Reducir la sensación de apetito*"],
+  "Café & Café Fit Cappuccino": ["Reducir la sensación de cansancio", "Reducir la sensación de apetito*"],
+  "Biopro+ Fit": ["Reducir la sensación de apetito gracias a la proteína*", "Nutrir tus músculos si haces ejercicio"],
+  "Protein Active Fit": ["Asimilar de manera óptima aminoácidos esenciales", "Reducir la sensación de apetito*"],
+  "Protein Xoup": ["Sopa con proteína vegetal en tres sabores", "Nutrición con Bioprotein Active"],
+  "Probal": ["Reforzar el bienestar femenino", "Té herbal con aguaje, dong quai y magnesio"],
+  "Passion": ["Mejorar la vitalidad", "Más energía con maca y ginseng"],
+  "Youth Elixir": ["Aumentar la vitalidad", "Antioxidantes como el resveratrol"],
+  "Golden FLX": ["Contribuir a la flexibilidad y movilidad de las articulaciones", "Té de especias con leche de coco"],
+  "Beauty-In": ["Piel con mayor elasticidad y más firme", "Fortalecer cabello y uñas"],
+  "ON": ["Mantener tu mente activa y alerta", "Reforzar tu función cognitiva"],
+  "No Stress": ["Mantener la sensación de equilibrio frente al estrés", "Mantener el enfoque sin producir somnolencia"],
+  "Pre Sport": ["Mantener la hidratación con electrolitos", "Mejorar tu desempeño deportivo"],
+  "Xtra Mile": ["Mantener la energía de manera sostenida", "Reducir la fatiga durante el ejercicio"],
+  "Post Sport": ["Ayudar a tu cuerpo a recuperarse luego del ejercicio", "Reponer electrolitos con agua de coco"],
+  "Biopro+ Sport": ["Mejorar la recuperación muscular", "Proteína con calostro y Actinos"],
+  "Protein Active Sport": ["Mantener el aporte de proteína de un deportista", "Mejorar la recuperación muscular"]
+};
+const GOALS = [  // preguntas gancho: llevan a una línea
+  {line:"energia", i:"☀", t:"Me falta energía en el día", s:"Bebidas para tus mañanas"},
+  {line:"limpia", i:"✿", t:"Quiero cuidar mi digestión", s:"Fibras y probióticos"},
+  {line:"nutricion", i:"◆", t:"Quiero nutrirme mejor", s:"Batidos de proteína"},
+  {line:"fit", i:"◎", t:"Estoy cambiando mis hábitos", s:"Cafés, tés y batidos fit"},
+  {line:"sport", i:"▲", t:"Entreno y quiero rendir", s:"Antes, durante y después"},
+  {line:"antiedad", i:"❀", t:"Quiero cuidar mi piel", s:"Colágeno y extractos"},
+  {line:"mental", i:"✦", t:"Vivo con mucho estrés", s:"Para días de estudio o trabajo"},
+  {line:"inmuno", i:"✚", t:"Quiero una rutina diaria de bienestar", s:"Aloe, ganoderma y tés"}
+];
+const TOP = [  // los más pedidos: cambia los nombres y el porqué
+  {name:"Prunex1", why:"Es el de precio más accesible de la Línea Limpia (desde S/\u00a021 la caja de 7) y se toma como infusión."},
+  {name:"Nutraday", why:"Una bebida diaria con frutas, moringa y quinua germinada: fácil de sumar al desayuno."},
+  {name:"Beauty-In", why:"Colágeno en sobres individuales, para llevar en la cartera y tomar en cualquier momento."},
+  {name:"Biopro+ Tect", why:"Batido de proteína láctea con calostro, en caja de 14 sobres o pote de 500\u00a0g."}
+];
+const P = [
+  ["limpia","Alpha Balance","Mezcla de vegetales verdes: alfalfa, espirulina, chlorella, espinaca y manzana verde.",[["DP 28 x 5 g","145879",12950]]],
+  ["limpia","Berry Balance","Bebida de berries con cranberry, frutas tropicales y vitaminas C y E.",[["DP 28 x 5 g","146065",16900]]],
+  ["limpia","Flora Liv","Cultivos probióticos con fibra prebiótica, granadilla y aguaymanto.",[["DP 28 x 5 g","142953",15400]]],
+  ["limpia","Liquid Fiber","Fibras prebióticas de achicoria: inulina y oligofructosa.",[["Caja 28 x 5 g","144289",10500]]],
+  ["limpia","Prunex1","Infusión con fibras: psyllium, inulina, linaza, guindón y anís estrellado.",[["DP 28 x 5 g","142626",7600],["Caja 7 x 5 g","144137",2100]]],
+  ["limpia","Rexet","Bebida efervescente con tuna roja, alcachofa, hierba luisa y vitaminas.",[["DP 28 x 5 g","145993",12950],["Caja 7 x 5 g","144175",3650]]],
+  ["energia","Nutraday","Bebida con moringa, frutas, quinua germinada, vitaminas y minerales.",[["DP 28 x 5 g","145716",12950]]],
+  ["energia","Vitaenergía","Aminoácidos, vitaminas y minerales con maíz morado, açaí y camu camu.",[["Caja 30 x 7.5 g","10105",12950]]],
+  ["inmuno","Vera+","Mezcla herbal con aloe vera, betaglucanos y hoja de olivo.",[["DP 28 x 5 g","143069",16900]]],
+  ["energia","Vita Xtra T+","Extractos de guayusa, té verde, açaí, maca y maíz morado.",[["DP 28 x 5 g","142625",12950],["Caja 7 x 5 g","144133",3650]]],
+  ["energia","Xpeed","Bebida lista para tomar. Elige el sabor.",[["Guaraná, pack x 4","146291",3950],["Citrus Power, pack x 4","146996",3950]]],
+  ["mental","ON","Aminoácidos y extractos: GABA, taurina, yerba mate y vitaminas B y C.",[["DP 28 x 5 g","143066",10500],["Caja 7 x 5 g","144134",2900]]],
+  ["nutricion","Protein Active","Proteína vegetal de quinua y arroz germinados, arveja y algas.",[["Vainilla y canela, caja 14 x 25 g","143205",14150],["Chocolate con avellanas, caja 14 x 25 g","143206",14150]]],
+  ["nutricion","Biopro+ Tect","Batido de proteína láctea con calostro y lactoferrina.",[["Caja 14 x 25 g","142169",11950],["Pote 500 g","141503",16300]]],
+  ["fit","Biopro+ Fit","Batido de proteína láctea con calostro y Prolibra.",[["Caja 14 x 25 g","142167",10800]]],
+  ["fit","Protein Active Fit","Proteína vegetal con L-carnitina, vitaminas y minerales.",[["Vainilla y canela, caja 14 x 25 g","143207",14900],["Chocolate con avellanas, caja 14 x 25 g","143208",14950]]],
+  ["fit","Protein Xoup","Sopa instantánea con proteína vegetal.",[["Crema criolla, caja 7 x 25 g","142456",6800],["Brócoli parmesano, caja 7 x 25 g","142455",6800],["Espárragos y alcachofa, caja 7 x 25 g","142457",6800]]],
+  ["inmuno","Gano+ Cappuccino","Café tipo cappuccino con Ganoderma lucidum.",[["DP 28 x 7.5 g","142627",9250]]],
+  ["inmuno","Gano+ T","Té blanco con Ganoderma lucidum y vitaminas C y D.",[["DP 28 x 5 g","146264",9250]]],
+  ["inmuno","Café Ganomax","Café tostado con Ganoderma lucidum y uña de gato.",[["Caja 28 x 5 g","141293",14600]]],
+  ["fit","Café & Café Fit","Café liofilizado con extracto de café verde.",[["Caja 28 x 5 g","141446",15950]]],
+  ["fit","Café & Café Fit Cappuccino","Bebida tipo cappuccino con extracto de café verde.",[["DP 28 x 15 g","141448",15950]]],
+  ["fit","Chocolate Fit","Bebida de cacao amazónico con proteína vegetal.",[["Caja 14 x 15 g","142478",9250]]],
+  ["fit","Thermo T3","Mezcla de té verde, negro y rojo con L-carnitina y cromo.",[["DP 28 x 5 g","142623",12950],["Caja 7 x 5 g","144136",3650]]],
+  ["fit","NoCarb-T","Bebida con fibras de yacón y achicoria, canela y té verde.",[["DP 28 x 5 g","142624",12950]]],
+  ["antiedad","Beauty-In","Péptidos de colágeno con coenzima Q10, biotina y zinc.",[["DP 28 x 5 g","143065",16300]]],
+  ["antiedad","Youth Elixir","Extractos de frutas con resveratrol y aminoácidos.",[["DP 28 x 5 g","145082",12950]]],
+  ["antiedad","Golden FLX","Bebida de cúrcuma, jengibre, canela y leche de coco.",[["DP 28 x 5 g","143142",14300]]],
+  ["antiedad","Passion","Aminoácidos con maca, ginseng y jalea real.",[["Caja 28 x 5 g","142477",12950]]],
+  ["antiedad","Probal","Bebida de la línea femenina con aguaje, camu camu y magnesio.",[["Caja 28 x 5 g","142472",16250]]],
+  ["mental","No Stress","L-teanina, ashwagandha, magnesio y vitaminas B.",[["DP 28 x 5 g","143070",14250],["Caja 7 x 5 g","144135",3650]]],
+  ["sport","Protein Active Sport","Proteína vegetal con BCAA y glutamina.",[["Vainilla y canela, caja 14 x 25 g","143286",15600],["Chocolate con avellanas, caja 14 x 25 g","143287",15650]]],
+  ["sport","Biopro+ Sport","Batido de proteína láctea con calostro.",[["Caja 14 x 25 g","143288",13250],["Pote 2 lb (aprox. 900 g)","141502",25950]]],
+  ["sport","Pre Sport","Bebida con electrolitos, citrulina y creatina.",[["Caja 28 x 5 g","143284",14300],["Caja 7 x 5 g","144192",3850]]],
+  ["sport","Xtra Mile","Palatinosa, agua de coco y sal de Maras.",[["Caja 28 x 5 g","143283",12950],["Caja 7 x 5 g","144191",3650]]],
+  ["sport","Post Sport","BCAA, glutamina, agua de coco y granada.",[["Caja 28 x 5 g","143285",14300],["Caja 7 x 5 g","144193",3850]]]
+];
+/* ================================================== */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sol = c => 'S/ ' + (c / 100).toFixed(2);
+if (/^AW-\d+$/.test(CONFIG.adsId || '')) {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', CONFIG.adsId);
+  const gs = document.createElement('script'); gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + CONFIG.adsId; document.head.appendChild(gs);
+}
+/* conversión de Google Ads: k = wa | store | join; valor en soles (1 si no hay pedido) */
+const conv = (k, value) => {
+  const to = (CONFIG.adsConv || {})[k];
+  if (!to || !window.gtag) return;
+  try { gtag('event', 'conversion', {send_to:to, value:value > 0 ? value : 1, currency:'PEN'}); } catch (e) {}
+};
+const track = (ev, extra) => {
+  try { if (window.fbq) fbq('trackCustom', ev, extra || {}); } catch (e) {}
+  try { if (window.gtag) gtag('event', ev, extra || {}); } catch (e) {}
+};
+const utm = new URLSearchParams(location.search).get('utm_campaign') || '';
+const waLink = msg => 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(msg + (utm ? '\n(ref: ' + utm + ')' : ''));
+const catOf = id => CATS.find(c => c.id === id);
+const SKU = {};
+P.forEach(p => p[3].forEach(v => { SKU[v[1]] = {name:p[1], pres:v[0], cents:v[2], cat:p[0]}; }));
+
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem('pedido') || '{}') || {}; } catch (e) { cart = {}; }
+Object.keys(cart).forEach(k => { if (!SKU[k] || !(cart[k] > 0)) delete cart[k]; });
+const saveCart = () => { try { localStorage.setItem('pedido', JSON.stringify(cart)); } catch (e) {} };
+const cartTotal = () => Object.keys(cart).reduce((t, k) => t + cart[k] * SKU[k].cents, 0);
+
+document.body.classList.toggle('draft', !!CONFIG.draft);
+const phone = '+' + CONFIG.whatsapp.replace(/^(\d{2})(\d{3})(\d{3})(\d+)$/, '$1 $2 $3 $4');
+document.querySelectorAll('[data-k]').forEach(el => { el.textContent = {name:CONFIG.name, city:CONFIG.city, phone}[el.dataset.k]; });
+const av = $('av');
+if (CONFIG.photo) { av.textContent = ''; av.style.backgroundImage = 'url("' + CONFIG.photo.replace(/"/g, '%22') + '")'; }
+else av.textContent = CONFIG.name.slice(0, 1).toUpperCase();
+
+document.querySelectorAll('[data-store]').forEach(a => { if (CONFIG.store) a.href = CONFIG.store; a.rel = 'noopener'; });
+document.querySelectorAll('[data-join]').forEach(a => { if (CONFIG.join) a.href = CONFIG.join; a.rel = 'noopener'; });
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa); a.rel = 'noopener'; });
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-ev]');
+  if (!a) return;
+  if (a.hasAttribute('data-store') && !CONFIG.store) e.preventDefault();
+  track(a.dataset.ev);
+  if (a.hasAttribute('data-wa')) { try { if (window.fbq) fbq('track', 'Contact'); } catch (er) {} }
+  if (a.hasAttribute('data-wa')) { track('whatsapp_click', {origen:a.dataset.ev}); conv('wa'); }
+  if (a.hasAttribute('data-store')) { track('store_click', {origen:a.dataset.ev}); conv('store'); }
+  if (a.hasAttribute('data-join')) conv('join');
+});
+
+
+/* pedido */
+const cartMsg = () => {
+  const ids = Object.keys(cart);
+  return 'Hola ' + CONFIG.name + ', quiero hacer este pedido:\n' +
+    ids.map(k => cart[k] + ' x ' + SKU[k].name + ' (' + SKU[k].pres + ') = ' + sol(cart[k] * SKU[k].cents)).join('\n') +
+    '\nTotal productos (precio de lista): ' + sol(cartTotal()) + '\nEntrega: por confirmar según mi zona.';
+};
+const renderCart = () => {
+  const ids = Object.keys(cart), n = ids.reduce((t, k) => t + cart[k], 0);
+  $('lines').innerHTML = ids.map(k => '<li><span>' + esc(SKU[k].name) + '</span><span class="amt">' + sol(cart[k] * SKU[k].cents) + '</span><small>' + esc(SKU[k].pres) + ' · ' + sol(SKU[k].cents) + ' c/u</small>' +
+    '<div class="qty"><button type="button" data-q="-1" data-id="' + k + '" aria-label="Quitar uno">−</button><b>' + cart[k] + '</b><button type="button" data-q="1" data-id="' + k + '" aria-label="Agregar uno">+</button><button type="button" class="rm" data-q="x" data-id="' + k + '">Quitar</button></div></li>').join('');
+  $('cartEmpty').hidden = ids.length > 0;
+  $('total').textContent = sol(cartTotal());
+  $('sendCart').href = ids.length ? waLink(cartMsg()) : '#';
+  $('bar').hidden = !ids.length;
+  $('barN').textContent = n + (n === 1 ? ' producto' : ' productos');
+  $('barT').textContent = sol(cartTotal());
+};
+$('lines').addEventListener('click', e => {
+  const b = e.target.closest('[data-q]');
+  if (!b) return;
+  const k = b.dataset.id;
+  if (b.dataset.q === 'x') delete cart[k]; else { cart[k] += +b.dataset.q; if (cart[k] < 1) delete cart[k]; }
+  saveCart(); renderCart();
+});
+$('sendCart').addEventListener('click', e => {
+  if (!Object.keys(cart).length) { e.preventDefault(); $('cartEmpty').textContent = 'Agrega al menos un producto para enviar tu pedido.'; return; }
+  try { if (window.fbq) fbq('track', 'Contact'); } catch (er) {}
+  try { if (window.gtag) gtag('event', 'whatsapp_click', {currency:'PEN', value:cartTotal() / 100}); } catch (er) {}
+  conv('wa', cartTotal() / 100);
+});
+
+/* ilustración de empaque por producto (se reemplaza por foto real cuando la tengas) */
+const pouch = (col, name) => {
+  if (CONFIG.images[name]) { const dk = CONFIG.darkImages.includes(name); return '<div class="ph' + (dk ? ' dk' : '') + '"><img loading="lazy" alt="' + esc(name) + '" src="' + esc(CONFIG.images[name]) + '"></div>'; }
+  let h2 = 0; for (const ch of name) h2 = (h2 * 31 + ch.charCodeAt(0)) % 997;
+  const r = -6 + h2 % 12;
+  return '<div class="ph" style="background:color-mix(in srgb,' + col + ' 14%,var(--card))"><svg viewBox="0 0 320 200" aria-hidden="true">' +
+    '<ellipse cx="160" cy="186" rx="96" ry="8" fill="#000" opacity=".12"/>' +
+    '<g transform="rotate(' + r + ' 140 110)"><path d="M98 34h84l6 150H92z" fill="#fff" stroke="#00000014"/><path d="M182 34l6 150h-34L124 34z" fill="' + col + '"/><path d="M150 34l18 0 -30 150h-12z" fill="#fff" opacity=".35"/><rect x="98" y="34" width="84" height="10" fill="#0000000f"/><rect x="104" y="110" width="44" height="5" rx="2" fill="' + col + '"/><rect x="104" y="120" width="30" height="4" rx="2" fill="#00000022"/><rect x="104" y="128" width="36" height="4" rx="2" fill="#00000022"/></g>' +
+    '<g transform="rotate(14 232 130)"><rect x="216" y="62" width="30" height="124" rx="5" fill="' + col + '"/><rect x="216" y="62" width="9" height="124" rx="4" fill="#fff" opacity=".25"/><rect x="221" y="110" width="20" height="26" rx="3" fill="#fff" opacity=".9"/></g>' +
+    '<circle cx="270" cy="52" r="16" fill="' + col + '" opacity=".25"/><circle cx="54" cy="70" r="10" fill="' + col + '" opacity=".2"/></svg></div>';
+};
+$('nProd').textContent = P.length;
+const tickItems = ['¿Por dónde empiezo? Te ayudo', 'Precios en soles', 'Pedido por WhatsApp', '8 líneas FuXion', 'Asesoría personal sin costo', 'Compra en la tienda virtual FuXion'];
+$('tick').innerHTML = tickItems.concat(tickItems).map(t => '<span>' + esc(t) + '</span>').join('');
+
+/* catálogo */
+let cat = 'todos', q = '';
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const chips = $('chips'), prods = $('prods');
+chips.innerHTML = [{id:'todos', label:'Todos'}].concat(CATS).map(c => '<button class="chip" type="button" data-id="' + c.id + '">' + esc(c.label) + '</button>').join('');
+const card = (p, why) => {
+    const c = catOf(p[0]), v = p[3];
+    const sel = v.length > 1
+      ? '<select aria-label="Presentación de ' + esc(p[1]) + '" data-sel>' + v.map(x => '<option value="' + x[1] + '">' + esc(x[0]) + '</option>').join('') + '</select>'
+      : '<span class="small">' + esc(v[0][0]) + '</span><input type="hidden" data-sel value="' + v[0][1] + '">';
+    return '<div class="prod">' + (why ? '<span class="flag">Más pedido</span>' : '') + pouch(c.c, p[1]) + '<span class="tag" style="color:' + c.c + '">' + esc(c.label) + '</span><h3>' + esc(p[1]) + '</h3>' + (why ? '<p class="why">' + esc(why) + '</p>' : '') + (BEN[p[1]] ? '<ul class="ben">' + BEN[p[1]].map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>' : '') + '<p>' + esc(p[2]) + '</p>' + sel +
+      '<div class="row"><span class="price" data-price>' + sol(v[0][2]) + '</span><button class="btn b3 sm" type="button" data-add>Agregar</button></div></div>';
+};
+const renderProds = () => {
+  chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === cat));
+  const list = P.filter(p => (cat === 'todos' || p[0] === cat) && (!q || norm(p[1] + ' ' + p[2] + ' ' + catOf(p[0]).label).includes(q)));
+  prods.innerHTML = CATS.map(c => {
+    const items = list.filter(p => p[0] === c.id);
+    if (!items.length) return '';
+    return '<div class="lh" style="--lc:' + c.c + '"><div><h3>' + esc(c.label) + '</h3><p>' + esc(c.d) + '</p></div></div>' + items.map(p => card(p)).join('');
+  }).join('');
+  $('none').hidden = list.length > 0;
+};
+$('goals').innerHTML = GOALS.map(g => { const c = catOf(g.line); return '<button type="button" class="goal" data-line="' + g.line + '" style="--gc:' + c.c + '"><i aria-hidden="true">' + g.i + '</i><span>' + esc(g.t) + '<small>' + esc(g.s) + ' · ' + esc(c.label) + '</small></span></button>'; }).join('');
+$('goals').addEventListener('click', e => {
+  const b = e.target.closest('[data-line]');
+  if (!b) return;
+  cat = b.dataset.line; q = ''; $('qs').value = ''; renderProds();
+  $('catalogo').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  track('elige_objetivo', {linea:cat});
+});
+const CONS = [
+{
+"q": "¿Te preocupa el colesterol?",
+"t": "Cuéntame tu caso y te oriento sobre productos del catálogo que pueden acompañar tus hábitos de alimentación.",
+"items": [],
+"line": "fit"
+},
+{
+"q": "¿Te preocupa la glucosa o el azúcar?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"NoCarb-T",
+"Mantener normales los niveles de glucosa, junto a una dieta balanceada y ejercicio."
+],
+[
+"Xtra Mile",
+"Mantener saludables los niveles de glucosa."
+]
+],
+"line": "fit"
+},
+{
+"q": "¿Tu digestión es lenta o te sientes hinchada?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Prunex1",
+"Sentirte más liviano sin las molestias de la hinchazón abdominal."
+],
+[
+"Liquid Fiber",
+"Mejorar la frecuencia de las evacuaciones intestinales de manera natural."
+]
+],
+"line": "limpia"
+},
+{
+"q": "¿Te molestan las articulaciones?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Golden FLX",
+"Contribuir a mejorar la flexibilidad y movilidad de las articulaciones."
+]
+],
+"line": "antiedad"
+},
+{
+"q": "¿Vives con estrés o ansiedad?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"No Stress",
+"Mantener la sensación de equilibrio frente al estrés y la ansiedad."
+]
+],
+"line": "mental"
+},
+{
+"q": "¿Te enfermas seguido?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Vera+",
+"Mantener activas tus defensas naturales."
+],
+[
+"Biopro+ Tect",
+"Mantener saludable el sistema de defensas del organismo."
+]
+],
+"line": "inmuno"
+},
+{
+"q": "¿Molestias del periodo o la menopausia?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Probal",
+"Controlar las molestias del periodo y mantener el balance durante la menopausia."
+]
+],
+"line": "antiedad"
+},
+{
+"q": "¿Quieres controlar tu peso?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Biopro+ Fit",
+"Apoyar un programa de control de peso, junto a una dieta balanceada y ejercicio."
+],
+[
+"Café & Café Fit",
+"Reducir la sensación de apetito."
+]
+],
+"line": "fit"
+},
+{
+"q": "¿Te sientes cansada todo el día?",
+"t": "Lo que describe el catálogo FuXion:",
+"items": [
+[
+"Vitaenergía",
+"Disipar la sensación de fatiga."
+],
+[
+"Vita Xtra T+",
+"Mantenerte alerta y de buen ánimo."
+]
+],
+"line": "energia"
+}
+];
+$('cons').innerHTML = CONS.map(c => '<div class="con"><h3>' + esc(c.q) + '</h3><p style="color:var(--mut);font-size:15px">' + esc(c.t) + '</p>' +
+  c.items.map(i => '<q><b>' + esc(i[0]) + '</b>' + esc(i[1]) + '</q>').join('') +
+  '<div class="acts"><a class="btn b1 sm" data-ev="whatsapp_condicion" href="' + esc(waLink('Hola ' + CONFIG.name + ', vi en tu página "' + c.q + '" y quiero que me orientes.')) + '" rel="noopener">Pregúntame</a>' +
+  (c.items.length ? '<button type="button" class="btn b2 sm" data-line="' + c.line + '">Ver productos</button>' : '') + '</div></div>').join('');
+$('cons').addEventListener('click', e => {
+  const b = e.target.closest('[data-line]');
+  if (!b) return;
+  cat = b.dataset.line; q = ''; $('qs').value = ''; renderProds();
+  $('catalogo').scrollIntoView();
+});
+const byName = n => P.find(p => p[1] === n);
+$('topGrid').innerHTML = TOP.filter(t => byName(t.name)).map(t => card(byName(t.name), t.why)).join('');
+chips.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cat = b.dataset.id; renderProds(); track('view_item_list', {categoria:cat}); } });
+$('qs').addEventListener('input', e => { q = norm(e.target.value.trim()); renderProds(); });
+[prods, $('topGrid')].forEach(el => el.addEventListener('change', e => {
+  if (!e.target.matches('select[data-sel]')) return;
+  e.target.closest('.prod').querySelector('[data-price]').textContent = sol(SKU[e.target.value].cents);
+}));
+[prods, $('topGrid')].forEach(el => el.addEventListener('click', e => {
+  const b = e.target.closest('[data-add]');
+  if (!b) return;
+  const id = b.closest('.prod').querySelector('[data-sel]').value;
+  cart[id] = (cart[id] || 0) + 1;
+  saveCart(); renderCart();
+  b.textContent = 'Agregado ✓'; setTimeout(() => { b.textContent = 'Agregar'; }, 1200);
+  track('add_to_cart', {currency:'PEN', value:SKU[id].cents / 100, items:[{item_id:id, item_name:SKU[id].name}]});
+}));
+renderProds();
+/* enlaces de anuncios: ?linea=<id> activa esa línea; ?q=<texto> busca ese producto */
+(() => {
+  const sp = new URLSearchParams(location.search);
+  const linea = (sp.get('linea') || '').toLowerCase(), qq = (sp.get('q') || '').trim().slice(0, 60);
+  let go = false;
+  if (linea && CATS.some(c => c.id === linea)) { cat = linea; go = true; }
+  if (qq) { $('qs').value = qq; q = norm(qq); go = true; }
+  if (!go) return;
+  renderProds();
+  track('view_item_list', {categoria:cat, busqueda:qq});
+  const toCat = () => $('catalogo').scrollIntoView({block:'start'});
+  requestAnimationFrame(toCat);
+  // las imágenes que cargan arriba mueven la página: se reajusta unas veces hasta que la persona toque o deslice
+  let n = 0; const iv = setInterval(() => { toCat(); if (++n > 6) clearInterval(iv); }, 300);
+  ['wheel', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, () => clearInterval(iv), {once:true, passive:true}));
+})();
+renderCart();
+
+/* testimonios: solo reales */
+const tst = $('tst');
+tst.innerHTML = CONFIG.testimonials.length
+  ? CONFIG.testimonials.map(t => '<figure class="q"><blockquote>“' + esc(t.text) + '”</blockquote><footer>' + esc(t.who) + '</footer></figure>').join('')
+  : [1, 2, 3].map(n => '<figure class="q"><span class="d">Falta: testimonio real ' + n + ' (con autorización, sin cifras de peso ni ingresos)</span><blockquote style="color:var(--mut)">Aquí va la experiencia de un cliente, con sus palabras.</blockquote><footer>Nombre del cliente, distrito</footer></figure>').join('');
+if (!CONFIG.testimonials.length && !CONFIG.draft) $('testimonios').hidden = true;
+
+/* formulario → WhatsApp */
+const fsend = $('fsend'), ferr = $('ferr');
+const fmsg = () => {
+  const n = $('fn').value.trim(), c = $('fc').value.trim();
+  const i = {comprar:'comprar productos', negocio:'ser socio independiente', ambos:'comprar productos y conocer cómo ser socio'}[$('fi').value];
+  return 'Hola ' + CONFIG.name + ', soy ' + n + (c ? ' de ' + c : '') + '. Me interesa ' + i + '.';
+};
+const upd = () => { fsend.href = waLink(fmsg()); };
+$('f').addEventListener('input', upd);
+upd();
+fsend.addEventListener('click', e => {
+  if (!$('fn').value.trim() || !$('fp').checked) { e.preventDefault(); ferr.textContent = 'Escribe tu nombre y acepta la política de datos para continuar.'; return; }
+  ferr.textContent = '';
+  try { if (window.fbq) fbq('track', 'Lead', {content_name:$('fi').value}); } catch (er) {}
+  try { if (window.gtag) gtag('event', 'generate_lead', {interes:$('fi').value}); } catch (er) {}
+  conv('wa');
+});
+$('f').addEventListener('submit', e => e.preventDefault());
+}
+</script>
+</body>
+</html>
